@@ -1,7 +1,7 @@
 # What these artifacts are, and when they were true
 
 *This directory was `_analysis/` in the application repository until 2026-09-25; it is now the root of
-`systema-research`.*
+`constructum-research` (developed privately as `systema-research`).*
 
 Everything here is a **frozen export**, not a live view. Nothing in this directory updates itself,
 and nothing downstream reads it. It exists so a question asked once does not have to be re-asked
